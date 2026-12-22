@@ -52,6 +52,7 @@ LEFT JOIN tipomanutencao tm
 	ON tm.cod_tipomanutencao_serial = pm.cod_tipomanutencao_serial
 AND pm.cod_oficina_serial is not NULL
 GROUP BY 
+emp.cod_empresa_serial,
 emp.razaosocial,
 pm.descricao,
 pm.periodicidade,

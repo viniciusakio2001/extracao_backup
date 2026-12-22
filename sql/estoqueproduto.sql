@@ -1,4 +1,5 @@
 select
+coalesce(e.cod_empresa_serial, ps.cod_empresa_serial) as cod_empresa_serial, -- empresa do almoxarifado (sem estoque: empresa do produto); usado no filtro do main.py
 emp.razaosocial,
 ps.cod_produtoservico_nominal,
 ps.descricao as descricao_produto,

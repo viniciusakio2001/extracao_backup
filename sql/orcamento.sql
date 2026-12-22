@@ -1,4 +1,5 @@
 SELECT
+	ov.cod_os_serial AS "Código da OS", -- usado no filtro de período (vazio = orçamento sem OS)
 	os.cod_os_nominal AS "os_origem",
 	ov.cod_empresa_serial,
 	emp.razaosocial,
